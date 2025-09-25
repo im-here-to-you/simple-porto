@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lidoz - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Hero -->
+  <section class="hero parallax" id="hero">
+    <div class="hero-content reveal">
+      <div>
+        <h1 id="typing-text">Lidoz</h1>
+        <p class="hero-subtext">
+          I'm a guy who interested with photography,<br>and technology
+        </p>
+      </div>
+      <div class="hero-images">
+        <img src="gambar/pic-1.jpg" alt="cat" class="reveal">
+        <img src="gambar/pic-2.jpg" alt="cat-2" class="reveal">
+      </div>
+    </div>
+    <button class="next-btn glow" onclick="scrollToSection('about')">NEXT</button>
+  </section>
+
+  <!-- About -->
+  <section class="about parallax" id="about">
+    <div class="about-content reveal">
+      <h2>About<br>Me</h2>
+      <div>
+        <p>
+          I like to take photo.<br>
+          Because it will satisfied me if the picture that I take<br>
+          are so cool
+        </p>
+        <div class="about-images">
+          <img src="gambar/Kelapa.webp" alt="Palm Tree" class="reveal">
+          <img src="gambar/cool.webp" alt="Cool Sunset" class="reveal">
+        </div>
+      </div>
+    </div>
+    <button class="next-btn glow" onclick="scrollToSection('contact')">NEXT</button>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact parallax" id="contact">
+    <div class="contact-content reveal">
+      <div class="contact-left">
+        <h2>Work with Me</h2>
+        <img src="gambar/lidoz.jpg" alt="Lidoz" class="reveal">
+        <img src="gambar/kuning.jpg" alt="Kuning" class="reveal">
+      </div>
+      <div class="contact-info">
+        <div>📍 Address: XXXXXX, XXXXXXXX, Indonesia</div>
+        <div>📧 Email: XXXXXX@gmail.com</div>
+        <div>📞 Phone: 0811111111</div>
+      </div>
+    </div>
+    <button class="next-btn glow" onclick="scrollToSection('hero')">BACK TO TOP</button>
+  </section>
+
+  <script src="index.js"></script>
+</body>
+</html>
